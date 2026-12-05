@@ -18,3 +18,9 @@ The skill asks for a short host profile (property names, check-in/out times, con
 ## Requirements
 - Claude with a browser tool (built-in browser or Claude in Chrome), signed in to each host/partner portal you use.
 - Works with any subset of the four channels.
+
+## Data handling
+- The plugin has no server of its own and stores nothing outside Claude.
+- It reads guest names, booking details, messages and reviews in the host's own Airbnb, Agoda YCS, Booking.com Extranet and Expedia Partner Central accounts, through the browser the host is signed in to.
+- The only data it sends anywhere is the replies, review responses and guest reviews the host approves, posted back to those same platforms.
+- The host profile (property facts, contacts, rules) is kept wherever the host chooses (for example Claude memory or a file of their own).

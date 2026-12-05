@@ -1,8 +1,24 @@
 {
   "name": "ota-guest-care",
+  "displayName": "OTA Guest Care",
   "version": "0.1.0",
   "description": "Guest care for short-term rental and hotel hosts on Airbnb, Agoda Homes, Booking.com and Expedia: reply to guest messages, respond to critical reviews to rebuild trust, and review checked-out Airbnb guests — always with host approval before anything is sent.",
-  "author": { "name": "OTA Guest Care" },
+  "author": {
+    "name": "OTA Guest Care"
+  },
+  "homepage": "https://github.com/dklinhhlg/ota-guest-care",
+  "repository": "https://github.com/dklinhhlg/ota-guest-care",
+  "supportUrl": "https://github.com/dklinhhlg/ota-guest-care/issues",
+  "documentationUrl": "https://github.com/dklinhhlg/ota-guest-care#readme",
   "license": "MIT",
-  "keywords": ["airbnb", "agoda", "booking-com", "expedia", "hospitality", "guest-messaging", "reviews", "short-term-rental"]
+  "keywords": [
+    "airbnb",
+    "agoda",
+    "booking-com",
+    "expedia",
+    "hospitality",
+    "guest-messaging",
+    "reviews",
+    "short-term-rental"
+  ]
 }
